@@ -1,6 +1,5 @@
-=== 21/02/2012 ===
-
-**Where:** ThoughtWorks office
+### 21/02/2012 @ 6:30pm ###
+**Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
 **Talks (15 min. each):**
 
@@ -9,30 +8,32 @@
 **Attendees (currently limited to 20 people):**
 
 1. Leonardo Borges [@leonardo_borges](http://twitter.com/leonardo_borges)
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
+
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. 
+16. 
+17. 
+18. 
+19. 
+20. 
 
 
 **Waiting List (please move names up if free spots appear):**
-1.
-2.
-3.
-4.
-5.
+
+1. 
+2. 
+3. 
+4. 
+5. 
