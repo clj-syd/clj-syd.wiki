@@ -7,7 +7,7 @@
 
 **Attendees (currently limited to 20 people):**
 
-1. Leonardo Borges [@leonardo_borges](http://twitter.com/leonardo_borges)
+1. Leonardo Borges - [@leonardo_borges](http://twitter.com/leonardo_borges)
 
 2. 
 3. 
