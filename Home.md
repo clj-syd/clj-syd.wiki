@@ -1,1 +1,1 @@
-Welcome to the clj-syd wiki!
+[[Next Meetings]]
