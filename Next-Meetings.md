@@ -10,7 +10,7 @@
 1. Leonardo Borges - [@leonardo_borges](http://twitter.com/leonardo_borges)
 
 2. Steve Buikhuizen - steve@whoto.com
-3. 
+3. Bayan Khalili
 4. 
 5. 
 6. 
