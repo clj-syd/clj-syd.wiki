@@ -1,9 +1,9 @@
 ### 21/02/2012 @ 6:30pm ###
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
-**Talks (15 min. each):**
+**Talks (Flexible at the moment. Talks from 15min to up to 45min are welcome):**
 
-* Sign up to talk
+* Your name - Your talk - Length
 
 **Attendees (currently limited to 20 people):**
 
