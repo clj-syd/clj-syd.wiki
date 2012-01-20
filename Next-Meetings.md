@@ -13,7 +13,7 @@
 2. Steve Buikhuizen - steve@whoto.com
 3. Bayan Khalili
 4. Julian Gamble - [@juliansgamble](http://twitter.com/juliansgamble)
-5. 
+5. Oliver Lambert - olambo@gmail.com
 6. 
 7. 
 8. 
