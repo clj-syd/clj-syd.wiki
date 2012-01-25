@@ -18,7 +18,7 @@
 7. Lincoln Stoll - [@lstoll](http://twitter.com/lstoll)
 8. Brian McKenna - [@puffnfresh](http://twitter.com/puffnfresh)
 9. Matt Quail - [@spudbean](http://twitter.com/spudbean)
-10. Michael Neale @michaelneale
+10. Michael Neale [@michaelneale](http://twitter.com/michaelneale)
 11. 
 12. 
 13. 
