@@ -17,7 +17,7 @@
 6. Josh Graham - [@delitescere](http://twitter.com/delitescere)
 7. Lincoln Stoll - [@lstoll](http://twitter.com/lstoll)
 8. Brian McKenna - [@puffnfresh](http://twitter.com/puffnfresh)
-9. 
+9. Matt Quail - [@spudbean](http://twitter.com/spudbean)
 10. 
 11. 
 12. 
