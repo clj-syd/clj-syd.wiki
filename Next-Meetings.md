@@ -16,7 +16,7 @@
 5. Oliver Lambert - olambo@gmail.com
 6. Josh Graham - [@delitescere](http://twitter.com/delitescere)
 7. Lincoln Stoll - [@lstoll](http://twitter.com/lstoll)
-8. 
+8. Brian McKenna - [@puffnfresh](http://twitter.com/puffnfresh)
 9. 
 10. 
 11. 
