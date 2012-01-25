@@ -15,7 +15,7 @@
 4. Julian Gamble - [@juliansgamble](http://twitter.com/juliansgamble)
 5. Oliver Lambert - olambo@gmail.com
 6. Josh Graham - [@delitescere](http://twitter.com/delitescere)
-7. 
+7. Lincoln Stoll - [@lstoll](http://twitter.com/lstoll)
 8. 
 9. 
 10. 
