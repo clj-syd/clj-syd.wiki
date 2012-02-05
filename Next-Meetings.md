@@ -9,6 +9,8 @@
 
 **Attendees (currently limited to 20 people):**
 
+Use our new [page on Meetup.com](www.meetup.com/clj-syd/) to RSVP
+
 1. Leonardo Borges - [@leonardo_borges](http://twitter.com/leonardo_borges)
 2. Steve Buikhuizen - steve@whoto.com
 3. Bayan Khalili
