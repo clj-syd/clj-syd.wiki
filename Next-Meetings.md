@@ -6,6 +6,7 @@
 **Talks (Flexible at the moment. Talks from 15min to up to 45min are welcome):**
 
 * Lincoln Stoll - Running Clojure apps on Heroku - 10-15m
+* Matt Quail - Paredit (in Eclipse) for the IDE junkie - 10m
 
 **Attendees (currently limited to 20 people):**
 
