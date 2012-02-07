@@ -15,7 +15,7 @@
 1. Leonardo Borges - [@leonardo_borges](http://twitter.com/leonardo_borges)
 2. Steve Buikhuizen - steve@whoto.com
 3. Bayan Khalili
-4. Julian Gamble - [@juliansgamble](http://twitter.com/juliansgamble)
+4. [Space freed up]
 5. Oliver Lambert - olambo@gmail.com
 6. Josh Graham - [@delitescere](http://twitter.com/delitescere)
 7. Lincoln Stoll - [@lstoll](http://twitter.com/lstoll)
