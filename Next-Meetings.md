@@ -5,7 +5,7 @@
 
 **Talks (Flexible at the moment. Talks from 15min to up to 45min are welcome):**
 
-* Your name - Your talk - Length
+* Lincoln Stoll - Running Clojure apps on Heroku - 10-15m
 
 **Attendees (currently limited to 20 people):**
 
