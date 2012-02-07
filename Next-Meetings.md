@@ -24,7 +24,7 @@ Use our new [page on Meetup.com](www.meetup.com/clj-syd/) to RSVP
 11. Jong-won Choi
 12. Patrick Lee
 13. Doug South - [@ideally_world](http://twitter.com/ideally_world)
-14. 
+14. Filippo Vitale - [@filippovitale](http://twitter.com/filippovitale)
 15. 
 16. 
 17. 
