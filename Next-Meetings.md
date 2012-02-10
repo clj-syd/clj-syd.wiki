@@ -7,6 +7,7 @@
 
 * Lincoln Stoll - Running Clojure apps on Heroku - 10-15m
 * Matt Quail - Paredit (in Eclipse) for the IDE junkie - 10m
+* Cosmin Stejerean - Building a better Clojure REPL - 30m
 
 **Attendees (currently limited to 20 people):**
 
@@ -26,7 +27,7 @@
 12. Patrick Lee
 13. Doug South - [@ideally_world](http://twitter.com/ideally_world)
 14. Filippo Vitale - [@filippovitale](http://twitter.com/filippovitale)
-15. 
+15. Cosmin Stejerean - [@offbytwo](http://twitter.com/offbytwo)
 16. 
 17. 
 18. 
