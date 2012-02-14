@@ -10,36 +10,6 @@
 * Cosmin Stejerean - Building a better Clojure REPL - 30m
 * Bayan Khalili - Where do I put my DependentStrategyTemplateAbstractFactory? - 10m
 
-**Attendees (currently limited to 20 people):**
+**Attend:**
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
-
-1. Leonardo Borges - [@leonardo_borges](http://twitter.com/leonardo_borges)
-2. Steve Buikhuizen - steve@whoto.com
-3. Bayan Khalili
-4. [Space freed up]
-5. Oliver Lambert - olambo@gmail.com
-6. Josh Graham - [@delitescere](http://twitter.com/delitescere)
-7. Lincoln Stoll - [@lstoll](http://twitter.com/lstoll)
-8. Brian McKenna - [@puffnfresh](http://twitter.com/puffnfresh)
-9. Matt Quail - [@spudbean](http://twitter.com/spudbean)
-10. Michael Neale - [@michaelneale](http://twitter.com/michaelneale)
-11. Jong-won Choi
-12. Patrick Lee
-13. Doug South - [@ideally_world](http://twitter.com/ideally_world)
-14. Filippo Vitale - [@filippovitale](http://twitter.com/filippovitale)
-15. Cosmin Stejerean - [@offbytwo](http://twitter.com/offbytwo)
-16. 
-17. 
-18. 
-19. 
-20. 
-
-
-**Waiting List (please move names up if free spots appear):**
-
-1. 
-2. 
-3. 
-4. 
-5. 
