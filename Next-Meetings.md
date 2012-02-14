@@ -8,6 +8,7 @@
 * Lincoln Stoll - Running Clojure apps on Heroku - 10-15m
 * Matt Quail - Paredit (in Eclipse) for the IDE junkie - 10m
 * Cosmin Stejerean - Building a better Clojure REPL - 30m
+* Bayan Khalili - Where do I put my DependentStrategyTemplateAbstractFactory? - 10m
 
 **Attendees (currently limited to 20 people):**
 
