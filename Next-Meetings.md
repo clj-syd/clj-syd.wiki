@@ -3,7 +3,7 @@
 ## 21/02/2012 @ 6:30pm ##
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
-**Talks (Flexible at the moment. Talks from 15min to up to 45min are welcome):**
+**Talks (Call for papers CLOSED):**
 
 * Lincoln Stoll - Running Clojure apps on Heroku - 10-15m
 * Matt Quail - Paredit (in Eclipse) for the IDE junkie - 10m
