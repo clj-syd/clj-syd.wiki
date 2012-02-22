@@ -1,4 +1,4 @@
-* [[Next Meeting and talk proposals]]
+* [[Next Meetings]]
 * [[Previous Meetings]]
 
 Add us to your calendar:
