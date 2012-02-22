@@ -6,6 +6,8 @@
 **Talks (Put your proposal down):**
 
 * Name - Title - length
+* Eric Springer - [Building a better 'Hello World'](https://groups.google.com/d/msg/clj-syd/qZrlJ2XFrA4/fVPSHAtXn3EJ) - 10 to 15m
+
 
 **Attend:**
 
