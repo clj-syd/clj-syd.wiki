@@ -3,7 +3,7 @@
 ## 20/03/2012 @ 6:30pm ##
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
-**Talks (Put your proposal down):**
+**Talks (4 slots):**
 
 * Name - Title - length
 * Eric Springer - [Building a better 'Hello World'](https://groups.google.com/d/msg/clj-syd/qZrlJ2XFrA4/fVPSHAtXn3EJ) - 10 to 15m
