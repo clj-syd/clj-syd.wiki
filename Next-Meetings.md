@@ -6,6 +6,6 @@
 **Talks (4 slots):**
 
 * Name - Title - length
-* Eric Springer - [Building a better 'Hello World'](https://groups.google.com/d/msg/clj-syd/qZrlJ2XFrA4/fVPSHAtXn3EJ) - 10 to 15m
+* Eric Springer - Making a DSL in clojure - 15m
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
