@@ -7,5 +7,6 @@
 
 * Name - Title - length
 * Eric Springer - Making a DSL in clojure - 15m
+* Liu Zehua - The Singapore Clojure Meetup in Jan - 10m
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
