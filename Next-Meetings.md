@@ -5,6 +5,6 @@
 
 **Talks (4 slots):**
 
-* Name - Title - length
+* Sam Gibson - Scala (FP) In The Real World - Probably 15 or 20 mins (I haven't had much time to rehearse)
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
