@@ -6,6 +6,6 @@
 **Talks (4 slots):**
 
 * You name - your talk - duration
-Harry Binnendijk & Steve Buikhuizen on Storm - realtime distributed processing with Clojure - 30 mins
+* Harry Binnendijk & Steve Buikhuizen on Storm - realtime distributed processing with Clojure - 30 mins
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
