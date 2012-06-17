@@ -7,6 +7,7 @@
 
 * Your name - Your talk - duration
 * Michael Neale - Agents, what even are they (I think I have it right) - 10 minutes
+* Eric Sprinter - A dry description of my [toy lisp](https://github.com/espringe/wisp) and maybe an introduction to (first-class) environments and fexpr's - 5 to 10 minutes
 
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
