@@ -8,7 +8,7 @@
 * Your name - Your talk - duration
 * Michael Neale - Agents, what even are they (I think I have it right) - 10 minutes
 * Eric Sprinter - A dry description of my [toy lisp](https://github.com/espringe/wisp) and maybe an introduction to (first-class) environments and fexpr's - 5 to 10 minutes
-* Leonardo Borges - From no code to environments, tests and db migrations in 15 seconds with Clojure - TDB
+* Leonardo Borges - From no code to environments, tests and db migrations in 15 seconds with Clojure - TBD
 
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
