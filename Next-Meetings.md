@@ -9,6 +9,7 @@
 * Michael Neale - Agents, what even are they (I think I have it right) - 10 minutes
 * Eric Springer - fexpr's, first-class environments and scoping - 5 to 10 minutes
 * Leonardo Borges - From no code to environments, tests and db migrations in 15 seconds with Clojure - TBD
+* Julian Gamble - Tutorial: Building a Simple Wiki in Clojure - 10 minutes
 
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
