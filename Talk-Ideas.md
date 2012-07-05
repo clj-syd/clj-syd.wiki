@@ -1,4 +1,5 @@
-Putting your name next to it doesn't mean you'll talk about it, it'll just give me visibility of which people are insterested in what.
+Putting your name next to it doesn't mean you'll talk about it. They're just subject you would like to hear more about. 
+Plus, it'll give me visibility of which people are insterested in what.
 
 * Your name - Your Idea
 * Your name - Your Idea
