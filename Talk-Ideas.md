@@ -4,5 +4,5 @@ Plus, it'll give me visibility of which people are insterested in what.
 * Bayan Khalili - Atoms
 * Bayan Khalili - Refs
 * Bayan Khalili - Datomic
-* Your name - Your Idea
+* Daniel Treacy - Immutability for real world applications
 * Your name - Your Idea
