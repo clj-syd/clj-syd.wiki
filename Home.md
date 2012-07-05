@@ -1,5 +1,6 @@
 * [[Next Meetings]]
 * [[Previous Meetings]]
+* [[Talk Ideas]]
 
 Add us to your calendar:
 
