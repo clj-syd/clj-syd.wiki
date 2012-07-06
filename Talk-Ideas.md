@@ -5,4 +5,6 @@ Plus, it'll give me visibility of which people are insterested in what.
 * Bayan Khalili - Refs
 * Bayan Khalili - Datomic
 * Daniel Treacy - Immutability for real world applications
+* Steve Buikhuizen - show me the idiom (group review of newbie code snippets)
+* Steve Buikhuizen - lightning talks on libraries for all common web/mobile issues e.g. validation, oauth, etc
 * Your name - Your Idea
