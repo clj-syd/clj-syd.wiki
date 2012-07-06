@@ -7,4 +7,4 @@ Plus, it'll give me visibility of which people are insterested in what.
 * Daniel Treacy - Immutability for real world applications
 * Steve Buikhuizen - show me the idiom (group review of newbie code snippets)
 * Steve Buikhuizen - lightning talks on libraries for all common web/mobile issues e.g. validation, oauth, etc
-* Dane Schneider - Typoes of projects and tasks that clojure is particularly well suited for
+* Dane Schneider - Types of projects and tasks that clojure is particularly well suited for
