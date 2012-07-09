@@ -10,3 +10,4 @@ Plus, it'll give me visibility of which people are insterested in what.
 * Dane Schneider - Examples of projects and tasks that clojure is particularly well suited for
 * Leonardo Borges - Macros in the real world
 * Mark Rickerby - Overtone, music synthesis in clj
+* Joao Salcedo - Light Table
