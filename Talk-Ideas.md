@@ -9,3 +9,4 @@ Plus, it'll give me visibility of which people are insterested in what.
 * Steve Buikhuizen - lightning talks on libraries for all common web/mobile issues e.g. validation, oauth, etc
 * Dane Schneider - Examples of projects and tasks that clojure is particularly well suited for
 * Leonardo Borges - Macros in the real world
+* Mark Rickerby - Overtone, music synthesis in clj
