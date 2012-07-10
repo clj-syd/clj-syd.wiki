@@ -11,3 +11,4 @@ Plus, it'll give me visibility of which people are insterested in what.
 * Leonardo Borges - Macros in the real world
 * Mark Rickerby - Overtone, music synthesis in clj
 * Joao Salcedo - Light Table
+* Michael Shaw - Macros
