@@ -7,6 +7,6 @@
 
 * Your name - Your talk - duration
 * Mark Hansen - Atoms - 20 minutes
-
+* Jong-won Choi - Writing macro - 20 min
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
