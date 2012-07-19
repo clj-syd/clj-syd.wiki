@@ -5,9 +5,9 @@
 
 **Talks (4 slots):**
 
-* Your name - Your talk - duration
 * Mark Hansen - Atoms - 20 minutes
 * Jong-won Choi - Writing macro - 20 min
 * Steve Buikhuizen - Show me the Idiom - 15 mins
+* Bayan Khalili - Yes Clojure Can! - 15 mins
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
