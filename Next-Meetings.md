@@ -5,7 +5,7 @@
 
 **Talks (4 slots):**
 
-* William Louth - JVM performance measurement, monitoring and management (Control & QoS) - One hour
+* William Louth - JVM Performance Past, Present & Predicted - One hour
 * Mark Hansen - Atoms - 20 minutes
 * Jong-won Choi - Writing macro - 20 min
 * Steve Buikhuizen - Show me the Idiom - 15 mins
