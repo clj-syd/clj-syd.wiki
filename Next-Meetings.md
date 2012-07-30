@@ -3,7 +3,7 @@
 ## 30/08/2012 @ 6:30pm ##
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
-**Talks (4 slots):**
+**Talks (4 slots - max 20min per talk):**
 
 * Your name - talk title - duration
 
