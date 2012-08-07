@@ -6,6 +6,6 @@
 **Talks (4 slots - max 20min per talk):**
 
 * Your name - talk title - duration
-* Eric Willigers - Functional Queues (Based on Okasaki's Real Time Queues) - TBD
+* Eric Willigers - Functional Queues (Based on Okasaki's Real Time Queues) - 20 mins
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
