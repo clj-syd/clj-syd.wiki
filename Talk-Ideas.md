@@ -12,3 +12,4 @@ Plus, it'll give me visibility of which people are interested in what.
 * Mark Rickerby - Overtone, music synthesis in clj
 * Joao Salcedo - Light Table
 * ~~Michael Shaw - Macros~~
+* Michael Shaw - Datomic
