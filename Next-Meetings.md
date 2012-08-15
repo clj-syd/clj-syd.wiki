@@ -8,5 +8,6 @@
 * Your name - talk title - duration
 * Eric Willigers - Functional Queues (Based on Okasaki's Real Time Queues) - 20 mins
 * Bayan Khalili - Macromania: Metaprogramming experiments in Clojure - 10 mins
+* Leonardo Borges - Clojure Reducers Library - TDB but probably 20 mins
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
