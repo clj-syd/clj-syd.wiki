@@ -6,7 +6,8 @@ Plus, it'll give me visibility of which people are interested in what.
 * Bayan Khalili - Datomic
 * Daniel Treacy - Immutability for real world applications
 * ~~Steve Buikhuizen - show me the idiom (group review of newbie code snippets)~~
-* Steve Buikhuizen - lightning talks on libraries for all common web/mobile issues e.g. validation, oauth, etc
+* Steve Buikhuizen - lein 1.x -> lein 2.0 - what's great about it?
+* Steve Buikhuizen - dev workflow trick sharing session (vim, emacs & ccw)
 * Dane Schneider - Examples of projects and tasks that clojure is particularly well suited for
 * Leonardo Borges - Macros in the real world
 * Mark Rickerby - Overtone, music synthesis in clj
