@@ -1,13 +1,11 @@
 <a href="http://www.google.com/calendar/render?cid=https%3A%2F%2Fwww.google.com%2Fcalendar%2Ffeeds%2Fa4v3blgfnlqdc0h6im9okr80tc%2540group.calendar.google.com%2Fpublic%2Fbasic" target="_blank"><img src="//www.google.com/calendar/images/ext/gc_button1.gif" alt="0" border="0"></a>
 
-## 30/08/2012 @ 6:30pm ##
+## 27/09/2012 @ 6:30pm ##
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
 **Talks (4 slots - max 20min per talk):**
 
 * Your name - talk title - duration
-* Eric Willigers - Functional Queues (Based on Okasaki's Real Time Queues) - 20 mins
-* Bayan Khalili - Macromania: Metaprogramming experiments in Clojure - 10 mins
-* Leonardo Borges - Reducers: A library and model for collection processing in Clojure - 20 mins
+
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
