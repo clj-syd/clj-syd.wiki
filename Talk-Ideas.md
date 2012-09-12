@@ -11,6 +11,7 @@ Plus, it'll give me visibility of which people are interested in what.
 * Dane Schneider - Examples of projects and tasks that clojure is particularly well suited for
 * Leonardo Borges - Macros in the real world
 * Leonardo Borges - Cascalog
+* Leonardo Borges - Monads
 * Mark Rickerby - Overtone, music synthesis in clj
 * Joao Salcedo - Light Table
 * ~~Michael Shaw - Macros~~
