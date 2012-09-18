@@ -8,6 +8,7 @@
 * Your name - talk title - duration
 
 * Dane Schneider - Parens all the way down: a web app in pure clojure - 20m
+* Zehua Liu - A little exercise with macro - 20m
 
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
