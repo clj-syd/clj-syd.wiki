@@ -7,5 +7,7 @@
 
 * Your name - talk title - duration
 
+* Dane Schneider - Parens all the way down: a web app in pure clojure 
+
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
