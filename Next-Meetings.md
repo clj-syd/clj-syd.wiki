@@ -5,9 +5,10 @@
 
 **Talks (4 slots - max 20min per talk):**
 
-* Your name - talk title - duration
+
 * Leonardo Borges - Learning Clojure from Birds (I'll talk state, immutability, agents and workflow) - 20min
 * Michael Neale - Deploying clojure apps (production, builds, hosting and more) - 20 minutes
 * Steve Buikhuizen - Clojurescript client/server development tooling and workflow - 20 mins
+* Julian Gamble - Clojure for beginners - live coding a bug tracker - 20 mins
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
