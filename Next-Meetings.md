@@ -10,6 +10,6 @@
 * Michael Neale - Deploying clojure apps (production, builds, hosting and more) - 20 minutes
 * Steve Buikhuizen - Clojurescript client/server development tooling and workflow - 20 mins
 * Julian Gamble - Clojure for beginners - live coding a bug tracker - 20 mins
-* Zoran Tomicic - Using [ringMon] (https://github.com/zoka/ringMon) to inject a web based REPL page into your Clojure application. See demo at [Heroku](http://webrepl.herokuapp.com/ringmon/monview.html)
+* Zoran Tomicic - Using [ringMon] (https://github.com/zoka/ringMon) to inject a web based REPL page into your Clojure application. See demo at [Heroku](http://webrepl.herokuapp.com/ringmon/monview.html) - 10 minutes.
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
