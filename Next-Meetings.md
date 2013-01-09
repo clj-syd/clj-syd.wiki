@@ -7,6 +7,7 @@
 
 * Name - Talk description - Duration
 * Zoran Tomicic - Using [ringMon] (https://github.com/zoka/ringMon) to inject a web based REPL page into your Clojure application. See demo at [Heroku](http://webrepl.herokuapp.com/ringmon/monview.html) - 10 minutes
+* Julian Gamble - @juliangamble - Big Data in Clojure using Cascalog to run on Hadoop to do Mapreduce queries - 15 minutes
 
 
 
