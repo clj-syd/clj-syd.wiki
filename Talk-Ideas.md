@@ -16,3 +16,4 @@ Plus, it'll give me visibility of which people are interested in what.
 * Joao Salcedo - Light Table
 * ~~Michael Shaw - Macros~~
 * Michael Shaw - Datomic
+* Dave Sann - If anyone is using Pallet, I am interested in a talk (or talks) on this - both for local dev and test deployment (e.g. virtualbox) and for staging and prod.
