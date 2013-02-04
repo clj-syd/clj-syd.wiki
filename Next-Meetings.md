@@ -7,7 +7,7 @@
 
 Bring your laptops. We'll divide ourselves in groups of 4 max. Problems to solve will be decided on the day. 
 
-Newcomers welcome.
+Newcomers welcome. Tell your friends.
 
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
