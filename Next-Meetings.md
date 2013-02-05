@@ -3,7 +3,7 @@
 ## 28/02/2013 @ 6:30pm ##
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
-**Hack night! Yup, no talks. Just code.**
+**Hack night event! Yup, no talks. Just code.**
 
 Bring your laptops. We'll divide ourselves in groups of 4 max. Problems to solve will be decided on the day. 
 
