@@ -5,7 +5,10 @@
 
 **Hack night event! Yup, no talks. Just code.**
 
-Bring your laptops. We'll divide ourselves in groups of 4 max. Problems to solve will be decided on the day. 
+Bring your laptops. 
+
+We'll divide ourselves in groups of 4 max so everyone gets a chance at the keyboard. 
+Problems to solve will be decided on the day. 
 
 Newcomers welcome. Tell your friends. There's no better way to learn than to code.
 
