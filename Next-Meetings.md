@@ -15,3 +15,13 @@ Newcomers welcome. Tell your friends. There's no better way to learn than to cod
 
 
 **Please use our new [page on Meetup.com](http://www.meetup.com/clj-syd/) to RSVP**
+
+
+
+## Talks pool ##
+
+
+
+**If you'd like to speak at a future meetup, just put your talk below and I'll schedule it.**
+
+* Name - title - duration
