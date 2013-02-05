@@ -8,7 +8,8 @@
 Bring your laptops. 
 
 We'll divide ourselves in groups of 4 max so everyone gets a chance at the keyboard. 
-Problems to solve will be decided on the day. 
+
+Problems to solve will be decided on the day. (bring ideas) 
 
 Newcomers welcome. Tell your friends. There's no better way to learn than to code.
 
