@@ -5,4 +5,4 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 
 |_. Your name/company name |_. Website |_. Using Clojure for? |_. Extras (project description, wiki page etc...) |
 | Michael Neale/CloudBees | http://developer.cloudbees.com | lots of small services, utilities | https://github.com/michaelneale/lein-cloudbees https://github.com/michaelneale/pingtown (just the public visible ones). Also - I work from here, but we aren't really an .au company. |
-| Leonardo Borges/ThoughtWorks | http://www.thoughtworks.com | micro services | Client agreements prevents me from giving too much info |
+| Leonardo Borges/ThoughtWorks | http://www.thoughtworks.com | micro services | Client agreements prevents me from giving too much info at this stage |
