@@ -1,4 +1,4 @@
-Here's a list of people using Clojure down under. At least the ones we've heard of. 
+Here's a list of people using Clojure in production down under. At least the ones we've heard of. 
 
 Feel free to edit the page and add your story. Alternatively, just send it to me - "leonardoborges.rj@gmail.com":mailto:leonardoborges.rj@gmail.com - and I'll happily add it here.
 
