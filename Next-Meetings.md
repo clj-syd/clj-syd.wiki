@@ -7,4 +7,4 @@
 
 * Name - title - duration
 * [Leonardo Borges](https://twitter.com/leonardo_borges) - News from Clojure/West - TBD
-* [Bayan Khalili](https://twitter.com/bayankhalili) - HOFs: "Rich Hickey already did it" - 5-10 minutes
+* [Bayan Khalili](https://twitter.com/bayankhalili) - "I wish Clojure had a... Oh! It does!" - 5-10 minutes
