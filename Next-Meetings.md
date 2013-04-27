@@ -4,5 +4,5 @@
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
 **Talks (up to four):**
-* Filippo - "It was nice to meet you at the first clj-syd hack night" (aka "How I solved the Project Euler Problem 411 in Clojure") - 20min
+* Filippo - "It was nice to meet you at the first clj-syd hack night" (aka "How I solved the Project Euler Problem 411 in Clojure") - 30min
 * Name - title - duration
