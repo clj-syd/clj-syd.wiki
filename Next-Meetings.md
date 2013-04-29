@@ -5,4 +5,5 @@
 
 **Talks (up to four):**
 * Filippo - "It was nice to meet you at the first clj-syd hack night" (aka "How I solved the Project Euler Problem 411 in Clojure") - 30min
-* Name - title - duration
+* Julian - <a href="https://twitter.com/juliansgamble">@juliansgamble</a> - "Writing a Datomic DSL" - 15min
+* Name - @handle - title - duration
