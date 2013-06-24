@@ -4,4 +4,5 @@
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
 **Talks (up to four):**
+* Bayan Khalili - [@bayankhalili](https://twitter.com/bayankhalili) - _Ah, crap, I blew it!_ - 5 minutes
 * Name - @handle - title - duration
