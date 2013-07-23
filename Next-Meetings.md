@@ -6,3 +6,4 @@
 **Talks (up to four):**
 * Name - @handle - title - duration
 * Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Intro to core.async - 15min
+* Julian Gamble - [@juliansgamble](https://twitter.com/juliansgamble) - Intro to Pedestal - 15min
