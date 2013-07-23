@@ -5,3 +5,4 @@
 
 **Talks (up to four):**
 * Name - @handle - title - duration
+* Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Intro to core.async - 15min
