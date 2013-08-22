@@ -3,5 +3,4 @@
 ## 29/08/2013 @ 6:30pm ##
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
-**Talks (up to four):**
-* Name - @handle - title - duration
+## Pedestal Hacknight ##
