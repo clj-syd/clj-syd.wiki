@@ -3,5 +3,5 @@
 ## 26/09/2013 @ 6:30pm ##
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
-**Talks:** (up to 4, 20min each
+**Talks** (up to 4, 20min each):
 * name - @handle - title - duration
