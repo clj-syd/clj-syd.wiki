@@ -5,4 +5,4 @@
 
 **Talks** (up to 4, 20min each):
 * name - @handle - title - duration
-* Brendan Bates - [@brendan_bates](https://twitter.com/brendan_bates) - His ClojureCup Entry - TBD
+* Yair Iny - Asylum: Clojure Cup and us - 15min
