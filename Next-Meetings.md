@@ -6,3 +6,4 @@
 **Talks** (up to 4, 20min each):
 * name - @handle - title - duration
 * Yair Iny - Asylum: Clojure Cup and us - 15min
+* Julian Gamble - @juliansgamble - Code Review - Program Organisation and Managing State - 15 mins
