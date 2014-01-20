@@ -10,8 +10,9 @@ Plus, it'll give me visibility of which people are interested in what.
 * Steve Buikhuizen - dev workflow trick sharing session (vim, emacs & ccw)
 * Dane Schneider - Examples of projects and tasks that clojure is particularly well suited for
 * Leonardo Borges - Macros in the real world
-* Leonardo Borges - Cascalog
+* ~~Leonardo Borges - Cascalog~~
 * Leonardo Borges - Monads
+* Leonardo Borges - Om/React
 * Mark Rickerby - Overtone, music synthesis in clj
 * Joao Salcedo - Light Table
 * ~~Michael Shaw - Macros~~
