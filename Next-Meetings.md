@@ -4,4 +4,5 @@
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
 **Talks** (up to 4, 20min each):
+* Filippo - @filippovitale - Clojure REPL or cluster deployment with Docker - 20min
 * name - @handle - title - duration
