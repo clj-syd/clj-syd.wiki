@@ -7,3 +7,7 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 | Michael Neale - CloudBees | http://developer.cloudbees.com | lots of small services, utilities | https://github.com/michaelneale/lein-cloudbees https://github.com/michaelneale/pingtown (just the public visible ones). Also - I work from here, but we aren't really an .au company. |
 | Leonardo Borges - ThoughtWorks | http://www.thoughtworks.com | micro services | Limited use at "Mi9":http://mi9.com.au/ 's back-end for the "Jump-In":http://jump-in.com.au/ mobile app|
 | Leonardo Borges, Korny Sietsma - ThoughtWorks | http://www.thoughtworks.com | micro services, web apps | micro services, web apps at "IOOF":http://www.ioof.com.au/|
+| Yair Iny, Brendan Bates @ ICM Consulting Pty Ltd | http://www.icm-consulting.com.au | All greenfield web and service projects | "Clojure + Ember Tutorials":http://www.icm-consulting.com.au/category/clojure-ember-tutorials-and-reference-material/ 
++ some small (publicly available) libraries: 
+"Confijulate":https://github.com/bbbates/confijulate 
+"Leader guarantee":https://github.com/bbbates/leader-guarantee |
