@@ -4,4 +4,4 @@
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
 **Talks** (up to 4, 20min each):
-* name - @handle - title - duration
+* Leonardo Borges - [@leonardo_borges](twitter.com/leonardo_borges) - Monads in Clojure - 20-ish min.
