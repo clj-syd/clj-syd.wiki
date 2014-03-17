@@ -19,4 +19,4 @@ Plus, it'll give me visibility of which people are interested in what.
 * Michael Shaw - Datomic
 * Dave Sann - If anyone is using Pallet, I am interested in a talk (or talks) on this - both for local dev and test deployment (e.g. virtualbox) and for staging and prod.
 * ~~Tim McGilchrist - Lenses with some real world code.~~
-* ~~Tim McGilchrist - Functional Reactive Programming ~~
+* ~~Tim McGilchrist - Functional Reactive Programming~~
