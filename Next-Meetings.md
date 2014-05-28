@@ -4,4 +4,5 @@
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
 **Talks** (up to 4, 20min each):
+* Robert Stuttaford - [@RobStuttaford](https://twitter.com/) - Introduction to Datomic - 60 mins (will be longer based on questions)
 * Name - [@handle](https://twitter.com/) - Title - Duration
