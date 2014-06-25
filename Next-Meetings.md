@@ -7,9 +7,3 @@
 * Name - [@juliansgamble](https://twitter.com/juliansgamble) - Applying the paradigms of core.async in Clojure and ClojureScript - 20 mins (could be longer with questions)
 * Name - [@handle](https://twitter.com/) - Title - Duration
 
-## 29/05/2014 @ 6:30pm ##
-**Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
-
-**Talks** (up to 4, 20min each):
-* Robert Stuttaford - [@RobStuttaford](https://twitter.com/) - Introduction to Datomic - 60 mins (will be longer based on questions)
-* Name - [@handle](https://twitter.com/) - Title - Duration
