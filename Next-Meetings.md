@@ -6,3 +6,5 @@
 **Talks** (up to 4, 20min each):
 * Name - [@handle](https://twitter.com/) - Title - Duration
 
+* Alain Picard - Dr.Alain.Picard@gmail.com - 
+    **From Common Lisp to Clojure - a personal journey**  -- 30 min
