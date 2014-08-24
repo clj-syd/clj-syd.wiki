@@ -5,7 +5,7 @@
 
 **Talks** (up to 4, 20min each):
 * Julian Gamble [@juliansgamble](http://twitter.com/juliansgamble) - Hindley Milner in Clojure - 5 minutes
-* Steve Buikhuizen [@stevebuik)(http://twitter.com/stevebuik) - Designs and libraries for Development Velocity with Clojure & ClojureScript - 10 minutes
+* Steve Buikhuizen [@stevebuik](http://twitter.com/stevebuik) - Designs and libraries for Development Velocity with Clojure & ClojureScript - 10 minutes
 * Julian Gamble [@juliansgamble](http://twitter.com/juliansgamble) - Adding Typed Clojure to An Application - 5 minutes
 
 * Name - [@handle](https://twitter.com/) - Title - Duration
