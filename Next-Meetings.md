@@ -5,4 +5,5 @@
 
 **Talks** (up to 4, 20min each):
 * [Mike Thompson](http://www.meetup.com/clj-syd/member/129060422/) - 'ClojureScript - Optimisations:none and Testing' - 10 mins
+* [Sam Roberton](http://www.meetup.com/clj-syd/members/152913552/) - 'Debugging in Clojure' - at least 20min (can easily be longer if there's time)
 * Name - [@handle](https://twitter.com/) - Title - Duration
