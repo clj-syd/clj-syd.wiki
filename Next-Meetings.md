@@ -4,4 +4,5 @@
 **Where:** ThoughtWorks office ( Level 8, 51 Pitt St.)
 
 **Talks** (up to 4, 20min each):
+* [Mike Thompson](http://www.meetup.com/clj-syd/member/129060422/) - 'ClojureScript - Optimisations:none and Testing' - 10 mins
 * Name - [@handle](https://twitter.com/) - Title - Duration
