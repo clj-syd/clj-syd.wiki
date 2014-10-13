@@ -5,3 +5,4 @@
 
 **Talks** (up to 4, 20min each):
 * Name - [@handle](https://twitter.com/) - Title - Duration
+* Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - The Algebra of Library Design - 30mins-ish
