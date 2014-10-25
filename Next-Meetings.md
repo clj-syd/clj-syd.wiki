@@ -6,3 +6,4 @@
 **Talks** (up to 4, 20min each):
 * Name - [@handle](https://twitter.com/) - Title - Duration
 * Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - The Algebra of Library Design - 30mins-ish
+* Julian Gamble - [@juliansgamble](https://twitter.com/juliansgamble) - Transducers - What are they? - 20mins-ish
