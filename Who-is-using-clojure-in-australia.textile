@@ -11,3 +11,4 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 + some small (publicly available) libraries: 
 "Confijulate":https://github.com/bbbates/confijulate 
 "Leader guarantee":https://github.com/bbbates/leader-guarantee |
+| Claudio Natoli - ROKT | http://www.rokt.com | analytics, micro services, misc small utilities | Data-analysis with R and Redshift |
