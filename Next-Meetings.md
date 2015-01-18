@@ -4,6 +4,6 @@
 **Where:** Atlassian's Headquarters (Level 6, 341 George St, Sydney)
 
 **Talks** (up to 4, 20min each):
-* Mike Thompson - Re-frame: a [Reagent](http://reagent-project.github.io/) Framework for [SPAs](http://en.wikipedia.org/wiki/Single-page_application) - 30 mins.  (mike.thompson@day8.com.au)
-Exclusive world wide launch :-)
+* Mike Thompson - Re-frame: a [Reagent](http://reagent-project.github.io/) Framework for [SPAs](http://en.wikipedia.org/wiki/Single-page_application) - 30 mins. 
+Exclusive worldwide launch :-)   (mike.thompson@day8.com.au)
 *  Name - @handle - Title - Duration
