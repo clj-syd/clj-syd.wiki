@@ -4,4 +4,4 @@
 **Where:** Atlassian's Headquarters (Level 6, 341 George St, Sydney)
 
 **Talks** (up to 4, 20min each):
-* Name - [@handle](https://twitter.com/) - Title - Duration
+* Mike Thompson - Re-frame: a Reagent Framework for SPAs - 30 mins.
