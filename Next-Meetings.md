@@ -6,4 +6,5 @@
 **Talks** (up to 4, 20min each):
 * Mike Thompson - Re-frame: a [Reagent](http://reagent-project.github.io/) Framework for [SPAs](http://en.wikipedia.org/wiki/Single-page_application) - 30 mins. 
 Exclusive worldwide launch :-)   (mike.thompson@day8.com.au)
+* Julian Gamble - @juliansgamble - Express Yourself - Static checking of Multiple Type Dynamic Dispatch using Protocols - 15 mins. 
 *  Name - @handle - Title - Duration
