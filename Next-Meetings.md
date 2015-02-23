@@ -5,4 +5,5 @@
 
 **Talks** (up to 3, 20-30min each):
 *  Sam Roberton - "Web forms: the tax returns of the internet" - 10-20 minutes
+*  Julian Gamble - [@juliansgamble](http://twitter.com/juliansgamble) - A simple relational database in about 300 lines of Clojure. - 10-20 minutes
 *  Name - @handle - Title - Duration
