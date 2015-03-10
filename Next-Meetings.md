@@ -6,3 +6,4 @@
 **Talks** (up to 3, 5-20min each):
 *  Name - @handle - Title - Duration
 *  Joe Bloggs - @joeblogs72 - My Rant about this Clojure Library - 5 mins
+* Attila Egri-Nagy - @EgriNagy - Exercises in Style: Sieving the primes - 15 mins
