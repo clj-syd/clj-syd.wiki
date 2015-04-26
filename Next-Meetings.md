@@ -6,3 +6,4 @@
 **Talks** (up to 3, 5-20min each):
 *  Name - @handle - Title - Duration
 * Attila Egri-Nagy - @EgriNagy - Exercises in Style: Sieving the primes - 15 mins
+* Alain Picard - @AlainPicard - My clojure/emacs workflow - live coding - 20 min or as long as people will listen to me
