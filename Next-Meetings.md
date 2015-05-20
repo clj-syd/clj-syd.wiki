@@ -4,5 +4,5 @@
 **Where:** ThoughtWorks (Level 8, 51 Pitt Street, Sydney)
 
 **Talks** (up to 3, 5-20min each):
-*  Bryan Maass - @escherize - Reagent in Real Life - 20m
+*  Bryan Maass - @escherize - Reagent in Real Life - 20m (I can go longer too - lots of reagent goodness.)
 *  Name - @handle - Title - Duration
