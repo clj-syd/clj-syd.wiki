@@ -5,5 +5,5 @@
 
 **Talks** (up to 3, 5-20min each):
 *  Bryan Maass - @escherize - Reagent in Real Life - 20m (I can go longer too - lots of reagent goodness.)
-*  Julian Gamble - @juliansgamble - Integrating Figwheel into an existing Om application
+*  Julian Gamble - @juliansgamble - Integrating Figwheel into an existing Om application - 15m
 *  Name - @handle - Title - Duration
