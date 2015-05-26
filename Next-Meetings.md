@@ -8,4 +8,4 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 3, 5-20min each):
 *  Bryan Maass - @escherize - Reagent in Real Life - 20m (I can go longer too - lots of reagent goodness.)
 *  Julian Gamble - @juliansgamble - Integrating Figwheel into an existing Om application - 15m
-*  Name - @handle - Title - Duration
+*  Leonardo Borges - @leonardo_borges - Something about types being useful? - 15-20m
