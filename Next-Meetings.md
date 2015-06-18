@@ -7,4 +7,5 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 3, 5-20min each):
 * Attila Egri-Nagy - @EgriNagy - core.logic intro - 20min
+* Sam Roberton - Emacs for Clojure - 30min (or so)
 *  Name - @handle - Title - Duration
