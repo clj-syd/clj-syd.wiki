@@ -2,10 +2,8 @@
 
 http://www.meetup.com/clj-syd
 
-## 25/06/2015 @ 6:30pm ##
+## 30/07/2015 @ 6:30pm ##
 **Where:** ThoughtWorks (Level 8, 51 Pitt Street, Sydney)
 
 **Talks** (up to 3, 5-20min each):
-* Attila Egri-Nagy - @EgriNagy - core.logic intro - 20min
-* Sam Roberton - Emacs for Clojure - 30min (or so)
 *  Name - @handle - Title - Duration
