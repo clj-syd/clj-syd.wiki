@@ -6,4 +6,4 @@ http://www.meetup.com/clj-syd
 **Where:** ThoughtWorks (Level 8, 51 Pitt Street, Sydney)
 
 **Talks** (up to 3, 5-20min each):
-*  Name - @handle - Title - Duration
+*  Steve Buikhuizen - [@steveb8n](https://twitter.com/steveb8n) - Observations from building a GraphQL web service - 15min
