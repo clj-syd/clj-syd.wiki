@@ -6,4 +6,5 @@ http://www.meetup.com/clj-syd
 **Where:** ThoughtWorks (Level 8, 51 Pitt Street, Sydney)
 
 **Talks** (up to 3, 5-20min each):
+* Julian Gamble - [@juliansgamble](https://twitter.com/juliansgamble) - Bringing the ideas of ClojureScript and core.async back to JavaScript - 10 mins 
 *  Name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - duration
