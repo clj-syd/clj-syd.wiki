@@ -7,4 +7,5 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 3, 5-20min each):
 * Julian Gamble - [@juliansgamble](https://twitter.com/juliansgamble) - Bringing the ideas of ClojureScript and core.async back to JavaScript - 10 mins 
-*  Name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - duration
+* Josh Graham - [@delitescere](https://twitter.com/delitescere) - Leiningen in minimal Docker containers, a recipe for standardised dev and CI environments - 10 mins
+* Name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - duration
