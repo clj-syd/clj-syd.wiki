@@ -6,4 +6,5 @@ http://www.meetup.com/clj-syd
 **Where:** ThoughtWorks (Level 8, 51 Pitt Street, Sydney)
 
 **Talks** (up to 3, 5-20min each):
+* Attila Egri-Nagy - [@EgriNagy](https://twitter.com/EgriNagy) - KIGEN, hunting for abstract state machines - 20 mins
 * Name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - duration
