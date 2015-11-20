@@ -7,5 +7,5 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 3, 5-20min each):
 * Attila Egri-Nagy - [@EgriNagy](https://twitter.com/EgriNagy) - KIGEN, hunting for abstract state machines - 20 mins
-* Bryan Maass - [@escherize](https://twitter.com/escherize) - Realtime Questions and Answers
+* Bryan Maass - [@escherize](https://twitter.com/escherize) - Realtime Questions and Answers - 20 mins
 * Ambrose Bonnaire-Sergeant (remote, Indiana, US)- [@ambrosebs](https://twitter.com/twitter_handle) - Latest core.typed feature demo - 20 mins
