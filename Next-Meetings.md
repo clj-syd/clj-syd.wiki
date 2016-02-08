@@ -3,8 +3,7 @@
 http://www.meetup.com/clj-syd
 
 ## 26/11/2015 @ 6:30pm ##
-**Where:** ThoughtWorks (Level 8, 51 Pitt Street, Sydney)
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
-**Talks** (up to 3, 5-20min each):
-* Attila Egri-Nagy - [@EgriNagy](https://twitter.com/EgriNagy) - KIGEN, hunting for abstract state machines - 20 mins
-* Ambrose Bonnaire-Sergeant (remote, Indiana, US)- [@ambrosebs](https://twitter.com/twitter_handle) - Latest core.typed feature demo - 20 mins
+**Talks** (up to 4, 5-20min each):
+* Name - [@handle](https://twitter.com/handle) - title - time
