@@ -7,4 +7,5 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Transducers 101 - 20mins
+* Julian Gamble - [@juliansgamble](https://twitter.com/juliansgamble) - Distributing state over the network - 20mins
 * Name - [@handle](https://twitter.com/handle) - title - time
