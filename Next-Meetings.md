@@ -6,7 +6,7 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
-* Bryan Maass - [@escherize](https://twitter.com/escherize) - Fetchh Postmortem - 20mins
+* Bryan Maass - [@escherize](https://twitter.com/escherize) - Fetchh Tech Investigation - 20mins
 
 
 ## 23/02/2016 @ 6:30pm ##
