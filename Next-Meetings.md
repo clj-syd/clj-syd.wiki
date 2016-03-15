@@ -16,7 +16,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* 
+* Sam Howie - [@samrhowie](https://twitter.com/samrhowie) - TBD - TDB
 * 
 * 
 
