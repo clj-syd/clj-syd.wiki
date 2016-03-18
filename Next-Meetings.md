@@ -7,7 +7,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Bryan Maass - [@escherize](https://twitter.com/escherize) - CLJS Fiddle - 20mins
-* 
+* Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Alien Technology - 5mins
 * 
 * 
 
