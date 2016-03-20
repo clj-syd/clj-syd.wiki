@@ -8,7 +8,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * Bryan Maass - [@escherize](https://twitter.com/escherize) - CLJS Fiddle - 20mins
 * Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Alien Technology - 5mins
-* 
+* Richard Friend - [@rikf](https://twitter.com/rikf) - React Native & Clojure script 5mins
 * 
 
 ## 26/04/2016 @ 6:00pm ##
