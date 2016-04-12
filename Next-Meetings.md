@@ -2,14 +2,6 @@
 
 http://www.meetup.com/clj-syd
 
-## 22/03/2016 @ 6:00pm ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* Bryan Maass - [@escherize](https://twitter.com/escherize) - CLJS Fiddle - 20mins
-* Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Alien Technology - 5mins
-* Karl Mikkelsen - [@karlmikko_](https://twitter.com/karlmikko_) - Async middleware for Ring/Compojure - 5-10 mins
-
 ## 26/04/2016 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
