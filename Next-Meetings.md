@@ -7,7 +7,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Sam Howie - [@samrhowie](https://twitter.com/samrhowie) - TBD - TDB
-* Richard Friend - [@rikf](https://twitter.com/rikf) - TBD - TBD
+* Richard Friend - [@rikf](https://twitter.com/rikf) - React Native & Clojurescript - 10 minutes
 * 
 * 
 
