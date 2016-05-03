@@ -2,15 +2,6 @@
 
 http://www.meetup.com/clj-syd
 
-## 26/04/2016 @ 6:00pm ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* Sam Howie - [@samrhowie](https://twitter.com/samrhowie) - You already know the Lambda Calculus - 15-20mins
-* Richard Friend - [@rikf](https://twitter.com/rikf) - React Native & Clojurescript - 10 minutes
-* Bryan Maass - [@escherize](https://twitter.com/escherize) - TBD
-* 
-
 ## 24/05/2016 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
