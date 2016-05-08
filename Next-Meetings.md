@@ -7,7 +7,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Bryan Maass - [@escherize](https://twitter.com/escherize) - TBD
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Chris Murphy - @murrphh(https://twitter.com/murrphh) - Om Next on the Client - Duration??
 * 
 * 
 
