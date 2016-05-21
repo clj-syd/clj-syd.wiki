@@ -16,7 +16,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* 
+* Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) = imminent and forkjoinpool - 10 minutes
 * 
 * 
 
