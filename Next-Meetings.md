@@ -8,7 +8,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * Bryan Maass - [@escherize](https://twitter.com/escherize) - TBD
 * Chris Murphy - [@murrphh](https://twitter.com/murrphh) - Om Next on the Client - 20mins
-* 
+* Harry Binnendijk - [@harrybin](https://twitter.com/harrybin) - clojure.spec - 15 mins
 * 
 
 ## 28/06/2016 @ 6:00pm ##
