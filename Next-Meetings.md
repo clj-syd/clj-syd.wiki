@@ -14,7 +14,7 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
-* Mike Thompson [@wazond](https://twitter.com/wazond) - Re-frame 0.8.0 - A Big Step Forward - 30 mins
+* Mike Thompson [@wazound](https://twitter.com/wazound) - Re-frame 0.8.0 - A Big Step Forward - 30 mins
 * name [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * 
 * 
