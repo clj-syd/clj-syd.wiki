@@ -7,6 +7,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Mike Thompson [@wazound](https://twitter.com/wazound) - Re-frame 0.8.0 - A Big Step Forward - 30 mins
+* Steve Buikhuizen [@steveb8n](https://twitter.com/steveb8n) - The function call stack as data - 20-30 mins
 * name [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * 
 * 
