@@ -2,15 +2,6 @@
 
 http://www.meetup.com/clj-syd
 
-## 23/08/2016 @ 6:00pm ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* Alain Picard - Clojure at goCatch - TBD
-* 
-* 
-
 ## 27/09/2016 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
