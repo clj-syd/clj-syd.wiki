@@ -2,8 +2,6 @@
 
 http://www.meetup.com/clj-syd
 
-## 27/09/2016 @ 6:00pm ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 ## 25/10/2016 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
