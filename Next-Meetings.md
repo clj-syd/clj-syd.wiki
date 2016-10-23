@@ -9,7 +9,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * Sam Roberton - [@sroberton](https://twitter.com/sroberton) - Clojure @ ROKT - 20 minutes
 ** Following on from Alain's fascinating presentation last meet-up of Clojure at GoCatch
-* Bryan Maass - [@escherize](https://twitter.com/escherize) - What if functions could gauge intent? - 20 minutes
+* Bryan Maass - [@escherize](https://twitter.com/escherize) - What if functions could gauge intent? - 20 minutes <!-- meetup's new logo is a dumpster fire what are they thinking? -->
 * 
 
 ## 22/11/2016 @ 6:00pm ##
