@@ -11,6 +11,8 @@ http://www.meetup.com/clj-syd
 ** Following on from Alain's fascinating presentation last meet-up of Clojure at GoCatch
 * Bryan Maass - [@escherize](https://twitter.com/escherize) - What if functions could gauge intent? - 20 minutes 
 * 
+* 
+
 
 ## 22/11/2016 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
