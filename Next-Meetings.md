@@ -2,8 +2,7 @@
 
 http://www.meetup.com/clj-syd
 
-
-## 22/11/2016 @ 6:00pm ##
+## 28/02/2017 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
@@ -11,3 +10,94 @@ http://www.meetup.com/clj-syd
 * 
 * 
 * 
+
+
+## 28/03/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
+
+## 25/04/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
+
+## 23/05/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
+
+## 27/06/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
+
+## 25/07/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
+
+## 22/08/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
+
+## 26/09/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
+
+## 24/10/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
+
+## 28/11/2017 @ 6:00pm ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* 
+* 
+* 
+
