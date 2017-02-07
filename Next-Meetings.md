@@ -16,7 +16,7 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
-* Sandipan Razzaque - [@srazzaque](https://twitter.com/twitter_handle) - Clojure for the hard stuff (financial systems) - 20min
+* Sandipan Razzaque - [@srazzaque](https://twitter.com/srazzaque) - Clojure for the hard stuff (financial systems) - 20min
 * 
 * 
 * 
