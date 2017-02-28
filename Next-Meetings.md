@@ -16,9 +16,9 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Sandipan Razzaque - [@srazzaque](https://twitter.com/srazzaque) - Clojure for the hard stuff (financial systems) - 20min
-* 
-* 
-* 
+* Leonardo Borges - [@leonardo_borges]() - SOMETHING AWESOME!!!!!
+* Ales Huzik - [@alesguzik]() - SOMETHING EVEN MORE AWESOME!!!!!!
+* Claudio Natoli []() - - The Most More Awesomest!
 
 
 ## 25/04/2017 @ 6:00pm ##
