@@ -9,7 +9,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * Sandipan Razzaque - [@srazzaque](https://twitter.com/srazzaque) - Clojure for the hard stuff (financial systems) - 20min
 * Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Property-based testing OR Customising core.match - 5-15min
-* Ales Huzik - [@alesguzik]() - SOMETHING EVEN MORE AWESOME!!!!!! - TBD
+* Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - SOMETHING EVEN MORE AWESOME!!!!!! - TBD
 
 
 ## 25/04/2017 @ 6:00pm ##
