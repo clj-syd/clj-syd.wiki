@@ -9,7 +9,6 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * Sandipan Razzaque - [@srazzaque](https://twitter.com/srazzaque) - Clojure for the hard stuff (financial systems) - 20min
 * Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Property-based testing OR Customising core.match - 5-15min
-* Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
 
 
 ## 25/04/2017 @ 6:00pm ##
@@ -17,8 +16,8 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Alain Picard - [my first name at gocatch.com] - Maintain your `compojure`! - 30 to 40 minutes
+* Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
 * Claudio Natoli - []() - TBD - TBD
-*
 *
 
 ## 23/05/2017 @ 6:00pm ##
@@ -26,8 +25,8 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Craig Malone - [@craigmalone](https://twitter.com/craigmalone) - Title - Duration
-* 
-* 
+* Steve
+* Alain Picard - [my first name at gocatch.com] - Lose your `compojure`! - 30 to 40 minutes 
 * 
 
 
