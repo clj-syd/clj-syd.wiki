@@ -27,7 +27,7 @@ http://www.meetup.com/clj-syd
 * Craig Malone - [@craigmalone](https://twitter.com/craigmalone) - Title - Duration
 * Steve
 * Alain Picard - [my first name at gocatch.com] - Lose your `compojure`! - 30 to 40 minutes 
-* 
+* Chris Murphy - @murrphh - Advent of Code - 30 mins
 
 
 ## 27/06/2017 @ 6:00pm ##
