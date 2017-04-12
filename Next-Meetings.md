@@ -17,7 +17,6 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * Alain Picard - [my first name at gocatch.com] - Maintain your `compojure`! - 30 to 40 minutes
 * Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
-* Claudio Natoli - []() - TBD - TBD
 *
 
 ## 23/05/2017 @ 6:00pm ##
