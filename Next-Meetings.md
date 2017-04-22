@@ -23,7 +23,7 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
-* Craig Malone - [@craigmalone](https://twitter.com/craigmalone) - Title - Duration
+* Craig Malone - [@craigmalone](https://twitter.com/craigmalone) - A Java developers first Clojure project - 10 to 15 mins
 * Steve
 * Alain Picard - [my first name at gocatch.com] - Lose your `compojure`! - 30 to 40 minutes 
 * Chris Murphy - [@murrphh](https://twitter.com/murrphh) - Advent of Code - 15 mins
