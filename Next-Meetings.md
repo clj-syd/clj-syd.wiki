@@ -29,11 +29,9 @@ http://www.meetup.com/clj-syd
 
 ## 27/06/2017 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-* Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
-
 
 **Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
 * 
 * 
 * 
