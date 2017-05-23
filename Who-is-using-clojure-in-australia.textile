@@ -15,4 +15,4 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 | Leonardo Borges / Vito Cassisi - Atlassian | https://www.atlassian.com/ | realtime data synchronisation |
 | Karl Mikkelsen - LockedOn | https://www.lockedon.com/ | web api, event processing | onyx, datomic|
 | Luke Atherton - Bookwell | https://www.bookwell.com.au/ | frontend, web api | datomic |
-| Derek Troy-West - Troy-West | https://www.troywest.com/ | distributed systems | Clients in NZ/AU/SG, cassandra, kafka, storm, onyx, riemann, etc. E.g. http://www.nasdaq.com/press-release/new-zealands-largest-telco-replaces-yahoo-with-smx-managed-messaging-email-solution-20170502-00216 |
+| Derek Troy-West - Troy-West | https://www.troywest.com/ | distributed systems | Clients in NZ/AU/SG, Example project:"Telco Messaging":http://www.nasdaq.com/press-release/new-zealands-largest-telco-replaces-yahoo-with-smx-managed-messaging-email-solution-20170502-00216  |
