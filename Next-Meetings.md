@@ -31,8 +31,8 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
-* 
-* 
+* Tom & Sebastian - clojure.spec
+* Greg -[@gregoltsov] - Beginning Clojurescript
 * 
 
 
@@ -41,7 +41,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Craig Malone - [@craigmalone](https://twitter.com/craigmalone) - A Java developers first Clojure project - 10 to 15 mins
-* 
+* Jamie - nrepl in an old, old Java App
 * 
 * 
 
