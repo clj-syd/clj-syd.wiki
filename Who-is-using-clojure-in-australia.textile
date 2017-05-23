@@ -12,4 +12,4 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 "Confijulate":https://github.com/bbbates/confijulate 
 "Leader guarantee":https://github.com/bbbates/leader-guarantee |
 | Claudio Natoli - ROKT | http://www.rokt.com | analytics, micro services, misc small utilities | Data-analysis with R and Redshift |
-| Leonardo Borges - Atlassian | https://www.atlassian.com/ | realtime data synchronisation | |
+| Leonardo Borges / Vito Cassisi - Atlassian | https://www.atlassian.com/ | realtime data synchronisation | |
