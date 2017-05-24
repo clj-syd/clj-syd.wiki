@@ -7,10 +7,7 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 | Michael Neale - CloudBees | http://developer.cloudbees.com | lots of small services, utilities | https://github.com/michaelneale/lein-cloudbees https://github.com/michaelneale/pingtown (just the public visible ones). Also - I work from here, but we aren't really an .au company. |
 | Leonardo Borges - ThoughtWorks | http://www.thoughtworks.com | micro services | Limited use at "Mi9":http://mi9.com.au/ 's back-end for the "Jump-In":http://jump-in.com.au/ mobile app|
 | Leonardo Borges, Korny Sietsma - ThoughtWorks | http://www.thoughtworks.com | micro services, web apps | micro services, web apps at "IOOF":http://www.ioof.com.au/|
-| Yair Iny, Brendan Bates @ ICM Consulting Pty Ltd | http://www.icm-consulting.com.au | All greenfield web and service projects | "Clojure + Ember Tutorials":http://www.icm-consulting.com.au/category/clojure-ember-tutorials-and-reference-material/ 
-+ some small (publicly available) libraries: 
-"Confijulate":https://github.com/bbbates/confijulate 
-"Leader guarantee":https://github.com/bbbates/leader-guarantee |
+| ICM Consulting Pty Ltd, Yair Iny (CEO), Brendan Bates (CTO), Robert Aboui (CIO), Emile Raffoul, Helder Klemp, Ajeethan Ragupathy, John Albeza | http://www.icm-consulting.com.au | Web and Mobile Applications; Messaging platforms; Fintech, Insurance and Telecommunication-based clients | Clients: "http://www.payreq.com.au":http://www.payreq.com.au, "https://www.ausdat.org.au/":https://www.ausdat.org.au/, "https://www.bigstonecapital.com.au":https://www.bigstonecapital.com.au, "http://www.petsure.com.au":http://www.petsure.com.au, "http://www.pandora.net/en-au":http://www.pandora.net/en-au |
 | Claudio Natoli - ROKT | http://www.rokt.com | analytics, micro services, misc small utilities | Data-analysis with R and Redshift |
 | Leonardo Borges / Vito Cassisi - Atlassian | https://www.atlassian.com/ | realtime data synchronisation |
 | Karl Mikkelsen - LockedOn | https://www.lockedon.com/ | web api, event processing | onyx, datomic|
