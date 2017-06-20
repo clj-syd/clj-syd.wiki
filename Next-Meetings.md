@@ -3,37 +3,13 @@
 http://www.meetup.com/clj-syd
 
 
-## 28/03/2017 @ 6:00pm ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* Sandipan Razzaque - [@srazzaque](https://twitter.com/srazzaque) - Clojure for the hard stuff (financial systems) - 20min
-* Leonardo Borges - [@leonardo_borges](https://twitter.com/leonardo_borges) - Property-based testing OR Customising core.match - 5-15min
-
-
-## 24/04/2017 @ 6:00pm ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* Alain Picard - [my first name at gocatch.com] - Maintain your `compojure`! - 30 to 40 minutes
-*
-
-## 23/05/2017 @ 6:00pm ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* Steve - Lightning talk - How to stay in the REPL
-* Chris Murphy - [@murrphh](https://twitter.com/murrphh) - Advent of Code - 15 mins
-
-
 ## 27/06/2017 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
 * Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
-* Tom & Sebastian - clojure.spec
-* Greg -[@gregoltsov] - Beginning Clojurescript
-* 
+* Sebastian Kichtan - Intro to clojure.spec
+* Greg Goltsov -[@gregoltsov] - Beginning Clojurescript
 
 
 ## 25/07/2017 @ 6:00pm ##
