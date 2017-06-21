@@ -9,6 +9,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
 * Sebastian Kichtan - Intro to clojure.spec
+* Thomas Crowley - Generating database with clojure.spec
 * Greg Goltsov -[@gregoltsov] - Beginning Clojurescript
 
 
