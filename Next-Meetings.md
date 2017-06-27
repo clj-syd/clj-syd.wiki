@@ -26,7 +26,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* 
+* Michael - Serverless architecture system for processing files at scale
 * 
 * 
 
