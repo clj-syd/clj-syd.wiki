@@ -7,7 +7,7 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
-* Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - Live components, or how to get rid of server state on the client - 20min?
+* Ales Huzik - [@aleshuzik](https://twitter.com/aleshuzik) - [Live components](https://github.com/alesguzik/live-components), or how to get rid of server state on the client and get realtime collaboration for free - 20min?
 * Thomas Crowley - Generating databases with clojure.spec
 * Greg Goltsov -[@gregoltsov] - Beginning Clojurescript
 
