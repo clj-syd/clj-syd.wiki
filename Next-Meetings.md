@@ -18,7 +18,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Michael - Serverless architecture system for processing files at scale
-* Brendon - Untitled - Unknown 
+* Brendan - [@brendan_bates](https://twitter.com/@brendan_bates) - Show & Tell: Running a Programming Competition (with Clojure) 
 
 
 
@@ -50,4 +50,3 @@ http://www.meetup.com/clj-syd
 * 
 * 
 * 
-
