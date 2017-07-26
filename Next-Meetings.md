@@ -7,7 +7,7 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
-* Craig Malone - [@craigmalone](https://twitter.com/craigmalone) - A Java developers first Clojure project - [[SlideShare]](https://www.slideshare.net/CraigMalone/a-java-developers-first-clojure-project)
+* Craig Malone - [@craigmalone](https://twitter.com/craigmalone) - A Java developers first Clojure project - [SlideShare](https://www.slideshare.net/CraigMalone/a-java-developers-first-clojure-project)
 * Jamie - nrepl in an old, old Java App
 * Sebastian Kichtan - Intro to clojure.spec 
 
