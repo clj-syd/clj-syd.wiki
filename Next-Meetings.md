@@ -19,7 +19,7 @@ http://www.meetup.com/clj-syd
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Michael - Serverless architecture system for processing files at scale
 * Brendan - [@brendan_bates](https://twitter.com/@brendan_bates) - Show & Tell: Running a Programming Competition (with Clojure)
-* Josh - [@delitescere](https://twitter.com/@delitescere) - ⚡️: Handling JWTs in your Clojure service (using [buddy-auth](https://funcool.github.io/buddy-auth/latest/))
+* Josh - [@delitescere](https://twitter.com/@delitescere) - Handling JWTs in your Clojure service (using [buddy-auth](https://funcool.github.io/buddy-auth/latest/)) - ⚡️ < 10 mins
 
 
 
