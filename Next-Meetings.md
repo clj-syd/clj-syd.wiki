@@ -28,7 +28,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* 
+* Steve - [@steveb8n](https://twitter.com/@steveb8n) - Stateful Generative Testing with Spec models - 30-45 mins
 * 
 * 
 
