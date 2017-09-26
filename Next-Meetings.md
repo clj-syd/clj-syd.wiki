@@ -11,14 +11,13 @@ http://www.meetup.com/clj-syd
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Steve - [@steveb8n](https://twitter.com/@steveb8n) - Stateful Generative Testing with Spec models - 30-45 mins
 * Clinton - haskell port of lib, faster multiplication
-*  
 
 ## 24/10/2017 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* Tom - experiences using Datomic
+* Clash of routes - Alain and Steve on ring vs pedestal routing
 * 
 * 
 
