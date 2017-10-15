@@ -11,7 +11,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Clash of routes - Alain and Steve on ring vs pedestal routing
-* 
+* Jong-won Choi - Lisp style RESTful API programming - 15-20min
 * 
 
 
