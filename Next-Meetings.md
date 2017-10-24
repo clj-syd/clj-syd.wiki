@@ -20,6 +20,6 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* 
+* Ruslan - - Building a FRP library in CLJS - 30min
 * 
 * 
