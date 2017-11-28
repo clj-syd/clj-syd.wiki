@@ -9,9 +9,13 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Josh Graham - [@delitescere](https://twitter.com/delitescere) - Clojure Lambdas Using Apex
-* 
+
 
 ## Next ##
 
 **Talks** (up to 4, 5-20min each):
 * Ruslan - [@northern_witch](https://twitter.com/northern_witch) - Building a FRP library in CLJS - 30min
+* Filippo - twitter? - cats for Clojure
+* Sam - twitter? - dunno yet
+* 
+
