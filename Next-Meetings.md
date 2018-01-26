@@ -3,19 +3,70 @@
 http://www.meetup.com/clj-syd
 
 
-## 28/11/2017 @ 6:00pm ##
+## 27/02/2018 @ 6:00pm ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* Josh Graham - [@delitescere](https://twitter.com/delitescere) - Clojure Lambdas Using Apex
+* Sam Roberton - [@sroberton](https://twitter.com/sroberton) - TBD - TBD
 
+## Mar, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+## Apr, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+## May, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+## June, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+## Jul, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+## Aug, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+## Sep, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+## Oct, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+## Nov, 2018 ##
+**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
+
+**Talks** (up to 4, 5-20min each):
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## Next ##
 
 **Talks** (up to 4, 5-20min each):
 * Ruslan - [@northern_witch](https://twitter.com/northern_witch) - Building a FRP library in CLJS - 30min
 * Filippo - twitter? - cats for Clojure
-* Sam - twitter? - dunno yet
-* 
 
