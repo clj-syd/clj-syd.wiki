@@ -8,6 +8,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Mike Thompson - [@wazound](https://twitter.com/twitter_handle) - `re-frame-10x`  - 20mins
 * Sam Roberton - [@sroberton](https://twitter.com/sroberton) - TBD - TBD
 
 ## Mar, 2018 ##
