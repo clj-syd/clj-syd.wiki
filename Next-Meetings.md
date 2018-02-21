@@ -9,7 +9,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Mike Thompson - [@wazound](https://twitter.com/twitter_handle) - Intro to `re-frame-10x`  - 20mins
-* Sam Roberton - [@sroberton](https://twitter.com/sroberton) - TBD - TBD
+* Sam Roberton - [@sroberton](https://twitter.com/sroberton) - A tour of Rokt's work queue namespace - 30mins
 
 ## Mar, 2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
