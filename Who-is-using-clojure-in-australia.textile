@@ -10,7 +10,7 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 | ICM Consulting Pty Ltd, Yair Iny (CEO), Brendan Bates (CTO), Robert Aboui (CIO), Emile Raffoul, Helder Klemp, Ajeethan Ragupathy, John Albeza | http://www.icm-consulting.com.au | Web and Mobile Applications; Messaging platforms; Fintech, Insurance and Telecommunication-based clients | Clients: "http://www.payreq.com.au":http://www.payreq.com.au, "https://www.ausdat.org.au/":https://www.ausdat.org.au/, "https://www.bigstonecapital.com.au":https://www.bigstonecapital.com.au, "http://www.petsure.com.au":http://www.petsure.com.au, "http://www.pandora.net/en-au":http://www.pandora.net/en-au |
 | Claudio Natoli - ROKT | http://www.rokt.com | analytics, micro services, misc small utilities | Data-analysis with R and Redshift |
 | Leonardo Borges / Vito Cassisi - Atlassian | https://www.atlassian.com/ | realtime data synchronisation |
-| Karl Mikkelsen - LockedOn | https://www.lockedon.com/ | web api, ios (cljs), event processing | onyx, datomic, re-natal|
+| Karl Mikkelsen / Kaloyan Avroniev - LockedOn | https://www.lockedon.com/ | web api, ios (cljs), event processing | onyx, datomic, re-natal|
 | Luke Atherton - Bookwell | https://www.bookwell.com.au/ | frontend, web api | datomic |
 | Troy-West | https://www.troywest.com/ | distributed systems | Clients in NZ/AU/SG; example project:"[nasdaq/press-release]":http://www.nasdaq.com/press-release/new-zealands-largest-telco-replaces-yahoo-with-smx-managed-messaging-email-solution-20170502-00216  |
 | Eric Tran - GoCatch | http://www.gocatch.com/ | micro services | Vehicle dispatch / booking system |
