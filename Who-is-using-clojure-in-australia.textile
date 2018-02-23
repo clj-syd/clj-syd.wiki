@@ -8,7 +8,7 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 | Leonardo Borges - ThoughtWorks | http://www.thoughtworks.com | micro services | Limited use at "Mi9":http://mi9.com.au/ 's back-end for the "Jump-In":http://jump-in.com.au/ mobile app|
 | Leonardo Borges, Korny Sietsma - ThoughtWorks | http://www.thoughtworks.com | micro services, web apps | micro services, web apps at "IOOF":http://www.ioof.com.au/|
 | ICM Consulting Pty Ltd, Yair Iny (CEO), Brendan Bates (CTO), Robert Aboui (CIO), Emile Raffoul, Helder Klemp, Ajeethan Ragupathy, John Albeza | http://www.icm-consulting.com.au | Web and Mobile Applications; Messaging platforms; Fintech, Insurance and Telecommunication-based clients | Clients: "http://www.payreq.com.au":http://www.payreq.com.au, "https://www.ausdat.org.au/":https://www.ausdat.org.au/, "https://www.bigstonecapital.com.au":https://www.bigstonecapital.com.au, "http://www.petsure.com.au":http://www.petsure.com.au, "http://www.pandora.net/en-au":http://www.pandora.net/en-au |
-| Claudio Natoli - ROKT | http://www.rokt.com | analytics, micro services, misc small utilities | Data-analysis with R and Redshift |
+| Rokt "Data & Integrations" team | http://www.rokt.com | data munging and data delivery; misc micro-services | Scheduled tasks, soft-real-time API delivery, customisable payload formatting;  getting data where it needs to go quickly, simply and reliably |
 | Leonardo Borges / Vito Cassisi - Atlassian | https://www.atlassian.com/ | realtime data synchronisation |
 | Karl Mikkelsen / Kaloyan Avroniev - LockedOn | https://www.lockedon.com/ | web api, ios (cljs), event processing | onyx, datomic, re-natal|
 | Luke Atherton - Bookwell | https://www.bookwell.com.au/ | frontend, web api | datomic |
