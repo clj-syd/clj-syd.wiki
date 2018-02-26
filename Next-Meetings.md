@@ -16,6 +16,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Filippo Ammazzalorso - [@twitter_handle](https://twitter.com/kill_the_bear) - First experiences with the funcool/cats library - 20 mins
 
 ## Apr, 2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
