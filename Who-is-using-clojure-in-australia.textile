@@ -14,3 +14,4 @@ Feel free to edit the page and add your story. Alternatively, just send it to me
 | Luke Atherton - Bookwell | https://www.bookwell.com.au/ | frontend, web api | datomic |
 | Troy-West | https://www.troywest.com/ | distributed systems | Clients in NZ/AU/SG; example project:"[nasdaq/press-release]":http://www.nasdaq.com/press-release/new-zealands-largest-telco-replaces-yahoo-with-smx-managed-messaging-email-solution-20170502-00216  |
 | Eric Tran - GoCatch | http://www.gocatch.com/ | micro services | Vehicle dispatch / booking system |
+| Filippo Ammazzalorso - CSIRO Data61 | http://data61.csiro.au/ | backend, micro services | Data ingestion module of the Stellar graph machine-learning platform (https://github.com/data61/stellar-ingest) |
