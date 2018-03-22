@@ -17,7 +17,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Steve Buikhuizen - [@steveb8n](https://twitter.com/steveb8n) - How to REPL: my new fav Clojure tool  - 20 mins
-* Filippo Ammazzalorso - [@fammazza](https://twitter.com/kill_the_bear) - First experiences with the funcool/cats library - 20 mins
+* Filippo Ammazzalorso - [@fammazza](https://twitter.com/fammazza) - First experiences with the funcool/cats library - 20 mins
 * Richard C - Cljs Performance Profiling
 * Boris Gordon - [@boztek](https://twitter.com/boztek) Clojure 1.9 new tools - cli, tools.deps and cljs.main
 
