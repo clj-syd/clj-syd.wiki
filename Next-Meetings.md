@@ -2,19 +2,10 @@
 
 http://www.meetup.com/clj-syd
 
-## 27/03/2018 @ 6:00pm ##
+## 24/04/2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* Steve Buikhuizen - [@steveb8n](https://twitter.com/steveb8n) - How to REPL: my new fav Clojure tool  - 20 mins
-* Richard C - Cljs Performance Profiling
-
-## Apr, 2018 ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Filippo Ammazzalorso - [@fammazza](https://twitter.com/fammazza) - First experiences with the funcool/cats library - 20 mins
 * Boris Gordon - [@boztek](https://twitter.com/boztek) Clojure 1.9 new tools - cli, tools.deps and cljs.main
 
