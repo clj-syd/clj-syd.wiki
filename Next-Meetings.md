@@ -5,10 +5,8 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Carlo - stateful-check
-* [**tentative**] Filippo Ammazzalorso - [@fammazza](https://twitter.com/fammazza) - First experiences with the funcool/cats library - 20 mins
-* [**tentative**] Boris Gordon - [@boztek](https://twitter.com/boztek) Clojure 1.9 new tools - cli, tools.deps and cljs.main
+* Filippo Ammazzalorso - [@fammazza](https://twitter.com/fammazza) - First experiences with the funcool/cats library - 20 mins
 
 ## June, 2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
@@ -16,6 +14,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Brendan - @brendan_bates - "Untitled core.async vs Go history lesson" - 20 or 30 min
+* Boris Gordon - [@boztek](https://twitter.com/boztek) Clojure 1.9 new tools - cli, tools.deps and cljs.main
 
 ## Jul, 2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
