@@ -13,6 +13,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Alain - [@twitter_handle](https://twitter.com/twitter_handle) - Core Logic - Duration
 * Boris Gordon - [@boztek](https://twitter.com/boztek) Clojure 1.9 new tools - cli, tools.deps and cljs.main
 
 ## Jul, 2018 ##
