@@ -2,25 +2,12 @@
 
 http://www.meetup.com/clj-syd
 
-## 26/06/2018 ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-* Alain Picard - Playing Poker with Core Logic - [Until I get booed off the stage]
-* Boris Gordon - [@boztek](https://twitter.com/boztek) Clojure 1.9 new tools - cli, tools.deps and cljs.main
-
-## Jul, 2018 ##
-**Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
-
-**Talks** (up to 4, 5-20min each):
-* Carlo - Restartable Exceptions - Duration
-
 ## Aug, 2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Carlo - Restartable Exceptions - Duration
 
 ## Sep, 2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
