@@ -20,6 +20,7 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
+* Filippo Ammazzalorso - [@fammazza](https://twitter.com/fammazza) - From relational to graph DB: a transducer-based ETL pipeline - 20 mins
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## Nov, 2018 ##
