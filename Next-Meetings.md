@@ -8,6 +8,7 @@ http://www.meetup.com/clj-syd
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Alain Picard - The Einstein Puzzle: more core.logic - (Lightning talk - 5 min)
+* Craig Worrall - Transacumen: Payments in Clojure - 10-15 min
 
 ## Sep, 2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
