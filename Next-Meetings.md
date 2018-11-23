@@ -2,12 +2,14 @@
 
 http://www.meetup.com/clj-syd
 
-## Nov, 2018 ##
+## 27/11/2018 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * Filippo Ammazzalorso - [@fammazza](https://twitter.com/fammazza) - From relational to graph DB using transducers - 20 mins
+* Tharaka Manawardhana - [@twitterhandle](https://twitter.com/twitterhandle) - Accessing graph databases using Clojure - 15min
+* Richard Gould - [@twitterhandle](https://twitter.com/twitterhandle) - LocalStack - TBD
 
 ## Next ##
 
