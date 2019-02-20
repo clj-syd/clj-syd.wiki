@@ -6,6 +6,9 @@ http://www.meetup.com/clj-syd
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
 **Talks** (up to 4, 5-20min each):
+* Alain Picard - Getting a tight clojurescript cider-repl with the new figwheel-main - 20min
+
+  I'm placing this talk as a place holder but happy to get bumped to next month if more interesting talks show up.  This talk will be purely about emacs tooling, with a bit of demo on the Quil graphics library.
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## March, 2019 ##
