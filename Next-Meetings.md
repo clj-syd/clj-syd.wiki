@@ -9,7 +9,7 @@ http://www.meetup.com/clj-syd
 * Alain Picard - Getting a tight clojurescript cider-repl with the new figwheel-main - 20min
 
   I'm placing this talk as a place holder but happy to get bumped to next month if more interesting talks show up.  This talk will be purely about emacs tooling, with a bit of demo on the Quil graphics library.
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Sam Roberton - [@sroberton](https://twitter.com/sroberton) - Macro-ifying protobuf - 10min - also happy to get bumped if there are other more interesting talks
 
 ## March, 2019 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
