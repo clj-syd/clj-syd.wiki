@@ -11,6 +11,8 @@ http://www.meetup.com/clj-syd
   I'm placing this talk as a place holder but happy to get bumped to next month if more interesting talks show up.  This talk will be purely about emacs tooling, with a bit of demo on the Quil graphics library.
 * Sam Roberton - [@sroberton](https://twitter.com/sroberton) - Macro-ifying protobuf - 10min - also happy to get bumped if there are other more interesting talks
 
+* Julian Gamble - [@juliansgamble](https://twitter.com/juliansgamble) - Lightning Talk - Let's Build a Compiler - Adventures with Scheme, Assembler and Rust. 
+
 ## March, 2019 ##
 **Where:** Atlassian (Level 6, 341 George Street, Sydney - entrance via Wynyard Street as per https://goo.gl/maps/FaRQNdK7fep)
 
