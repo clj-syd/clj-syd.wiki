@@ -6,7 +6,7 @@ http://www.meetup.com/clj-syd
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* Chris Murphy - [@twitter_handle](https://twitter.com/twitter_handle) - HugSQL - 15 minutes
+* Chris Murphy - [@murrphh](https://twitter.com/murrphh) - HugSQL - 15 minutes
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
