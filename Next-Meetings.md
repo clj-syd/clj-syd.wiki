@@ -2,7 +2,7 @@
 
 http://www.meetup.com/clj-syd
 
-## March, 2019 ##
+## March 26, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
