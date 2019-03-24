@@ -7,7 +7,8 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Chris Murphy - [@murrphh](https://twitter.com/murrphh) - HugSQL - 15 minutes
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Richard Gould - Recent Clojure news - 10-15 minutes
+* Derek Troy-West - Some show-and-tell: devcards & visualing graphs - 15 minutes
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## April, 2019 ##
