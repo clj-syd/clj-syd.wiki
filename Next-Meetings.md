@@ -7,15 +7,17 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Chris Murphy - [@murrphh](https://twitter.com/murrphh) - HugSQL - 15 minutes
-* Richard Gould - Recent Clojure news - 10-15 minutes
+* (Richard, but general crowd-sourced) - Recent Clojure news
 * Derek Troy-West - Some show-and-tell: devcards & visualing graphs - 15 minutes
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
-## April, 2019 ##
+## April 23, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Steve - Generating code from data
+* Richard Gould - Recent Clojure news - 10-15 minutes
+* Chris Murphy - [@murrphh](https://twitter.com/murrpph) - Component / mount / integrant
+* Alain - Datascript
 
 ## May, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
