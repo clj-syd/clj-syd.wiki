@@ -14,16 +14,16 @@ http://www.meetup.com/clj-syd
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* Steve - Generating code from data
 * Richard Gould - Recent Clojure news - 10-15 minutes
 * Chris Murphy - [@murrphh](https://twitter.com/murrpph) - Component / mount / integrant
-* Alain - Datascript
 
 ## May, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Steve - Generating code from data
+* Alain - Datascript
 
 ## June, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
