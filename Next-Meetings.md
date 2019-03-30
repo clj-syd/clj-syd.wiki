@@ -15,7 +15,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Richard Gould - Recent Clojure news - 10-15 minutes
-* Chris Murphy - [@murrphh](https://twitter.com/murrpph) - Component / mount / integrant
+* Chris Murphy - [@murrphh](https://twitter.com/murrpph) - Component / mount / integrant - 20 minutes
 
 ## May, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
