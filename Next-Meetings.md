@@ -10,7 +10,7 @@ http://www.meetup.com/clj-syd
 * (Richard, but general crowd-sourced) - Recent Clojure news
 * Derek Troy-West - Some show-and-tell: devcards & visualing graphs - 15 minutes
 
-## April 23, 2019 ##
+## April 30, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
