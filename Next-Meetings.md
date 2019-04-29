@@ -2,28 +2,21 @@
 
 http://www.meetup.com/clj-syd
 
-## March 26, 2019 ##
-**Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-
-**Talks** (up to 4, 5-20min each):
-* Chris Murphy - [@murrphh](https://twitter.com/murrphh) - HugSQL - 15 minutes
-* (Richard, but general crowd-sourced) - Recent Clojure news
-* Derek Troy-West - Some show-and-tell: devcards & visualing graphs - 15 minutes
-
 ## April 30, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* Richard Gould - Recent Clojure news - 10-15 minutes
 * Chris Murphy - [@murrphh](https://twitter.com/murrpph) - Component / mount / integrant - 20 minutes
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## May, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Richard Gould - Recent Clojure news - 10-15 minutes
 * Steve - Generating code from data
 * Alain - Datascript
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## June, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
