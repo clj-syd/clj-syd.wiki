@@ -2,13 +2,6 @@
 
 http://www.meetup.com/clj-syd
 
-## April 30, 2019 ##
-**Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-
-**Talks** (up to 4, 5-20min each):
-* Chris Murphy - [@murrphh](https://twitter.com/murrpph) - Component / mount / integrant - 20 minutes
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-
 ## May, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
