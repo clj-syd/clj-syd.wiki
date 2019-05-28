@@ -47,11 +47,3 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-
-
-## Possible volunteers??? ##
-
-**Talks** (up to 4, 5-20min each):
-* Ruslan - [@northern_witch](https://twitter.com/northern_witch) - Building a FRP library in CLJS - 30min
-* Richard - *add-watch for fun and... well, just fun* - 10 min
-* Steve B. - How to generate your full stack - 30 mins
