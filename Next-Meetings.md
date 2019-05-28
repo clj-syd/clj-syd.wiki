@@ -6,7 +6,6 @@ http://www.meetup.com/clj-syd
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* Richard Gould - Recent Clojure news - 10-15 minutes
 * Steve - Generating code from data
 * Alain - Datascript
 
