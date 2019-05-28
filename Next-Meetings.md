@@ -2,46 +2,47 @@
 
 http://www.meetup.com/clj-syd
 
-## May, 2019 ##
+## May 28, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
 * Richard Gould - Recent Clojure news - 10-15 minutes
 * Steve - Generating code from data
 * Alain - Datascript
+
+## June 25, 2019 ##
+**Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
+
+**Talks** (up to 4, 5-20min each):
+* ??? maybe a talk introducing jdbc.next, if anyone wants to volunteer?
+* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
-## June, 2019 ##
+## July 23, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
-## July, 2019 ##
+## August 27, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
-## Aug, 2019 ##
+## September 24, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
-## Sept, 2019 ##
+## October 22, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
-## Oct, 2019 ##
-**Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-
-**Talks** (up to 4, 5-20min each):
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-
-## Nov, 2019 ##
+## November 26, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
