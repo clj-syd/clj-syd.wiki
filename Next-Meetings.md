@@ -13,6 +13,9 @@ http://www.meetup.com/clj-syd
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
+* Richard Gould - Recent Clojure news - 10-15 minutes
+* Filippo - something something Clojure
+* Mike T - HTTP requests - an ensemble of handlers
 * ??? maybe a talk introducing jdbc.next, if anyone wants to volunteer?
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
