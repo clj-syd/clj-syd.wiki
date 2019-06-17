@@ -2,13 +2,6 @@
 
 http://www.meetup.com/clj-syd
 
-## May 28, 2019 ##
-**Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-
-**Talks** (up to 4, 5-20min each):
-* Steve - Generating code from data
-* Alain - Datascript
-
 ## June 25, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
