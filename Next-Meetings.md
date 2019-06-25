@@ -7,21 +7,24 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Richard Gould - Recent Clojure news - 10-15 minutes
-* Mike T - HTTP requests - an ensemble of handlers
+* Carlo
+
 
 ## July 23, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
+* Mike T - HTTP requests - an ensemble of handlers
 * Filippo - something something Clojure
-* ??? maybe a talk introducing jdbc.next, if anyone wants to volunteer?
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Nicholas H - pick a topic, any topic
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## August 27, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
+* ??? maybe a talk introducing jdbc.next, if anyone wants to volunteer?
+* Steve - inventive talk title goes here
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## September 24, 2019 ##
