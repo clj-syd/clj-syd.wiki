@@ -14,6 +14,7 @@ http://www.meetup.com/clj-syd
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
+* Steve - Q & A panel -- topic TBD
 * Mike T - HTTP requests - an ensemble of handlers
 * Filippo - something something Clojure
 * Nicholas H - pick a topic, any topic
