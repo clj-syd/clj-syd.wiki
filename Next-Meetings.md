@@ -17,14 +17,13 @@ http://www.meetup.com/clj-syd
 * Steve - Q & A panel -- topic TBD
 * Mike T - HTTP requests - an ensemble of handlers
 * Filippo - something something Clojure
-* Nicholas H - pick a topic, any topic
+* Nicholas H - a tour of [jdbc.next](https://github.com/seancorfield/next-jdbc)
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## August 27, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* ??? maybe a talk introducing jdbc.next, if anyone wants to volunteer?
 * Steve - inventive talk title goes here
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
