@@ -17,7 +17,7 @@ http://www.meetup.com/clj-syd
 * Steve - Q & A panel -- topic TBD
 * Mike T - HTTP requests - an ensemble of handlers
 * Filippo - something something Clojure
-* Nicholas H - a tour of [jdbc.next](https://github.com/seancorfield/next-jdbc)
+* Nicholas H - a tour of [next.jdbc](https://github.com/seancorfield/next-jdbc)
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## August 27, 2019 ##
