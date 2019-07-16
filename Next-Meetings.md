@@ -2,23 +2,14 @@
 
 http://www.meetup.com/clj-syd
 
-## June 25, 2019 ##
-**Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-
-**Talks** (up to 4, 5-20min each):
-* Richard Gould - Recent Clojure news - 10-15 minutes
-* Carlo
-
-
 ## July 23, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* Steve - Q & A panel -- topic TBD
+* Steve - Q & A panel - Creating fixture data in databases
+* Nicholas H - a tour of [next.jdbc](https://github.com/seancorfield/next-jdbc)
 * Mike T - HTTP requests - an ensemble of handlers
 * Filippo - something something Clojure
-* Nicholas H - a tour of [next.jdbc](https://github.com/seancorfield/next-jdbc)
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## August 27, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
