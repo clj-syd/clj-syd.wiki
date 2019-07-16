@@ -9,12 +9,12 @@ http://www.meetup.com/clj-syd
 * Steve - Q & A panel - Creating fixture data in databases
 * Nicholas H - a tour of [next.jdbc](https://github.com/seancorfield/next-jdbc)
 * Mike T - HTTP requests - an ensemble of handlers
-* Filippo - (??? maybe) - something something Clojure
 
 ## August 27, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
+* Filippo - something something Clojure
 * Steve - inventive talk title goes here
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
