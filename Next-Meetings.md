@@ -11,19 +11,20 @@ http://www.meetup.com/clj-syd
 
 ## September 24, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-
 **Talks** (up to 4, 5-20min each):
-* Steve - inventive talk title goes here
+* Filippo - Maybe (conclusion to monad talk)
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## October 22, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
+* Carlo - either Specter or composable continuations
+* maybe Steve - Specter, if Carlo is talking about continuations?
 
 **Talks** (up to 4, 5-20min each):
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## November 26, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-
 **Talks** (up to 4, 5-20min each):
+* maybe Alain - what's missing from Clojure that we should have from Common Lisp
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
