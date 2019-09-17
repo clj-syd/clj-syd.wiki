@@ -2,13 +2,6 @@
 
 http://www.meetup.com/clj-syd
 
-## August 27, 2019 ##
-**Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-
-**Talks** (up to 4, 5-20min each):
-* Filippo - Using the reader monad in Clojure - 15 min
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
-
 ## September 24, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 **Talks** (up to 4, 5-20min each):
