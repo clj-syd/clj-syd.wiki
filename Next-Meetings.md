@@ -2,14 +2,10 @@
 
 http://www.meetup.com/clj-syd
 
-## September 24, 2019 ##
-**Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-**Talks** (up to 4, 5-20min each):
-* Sam - [@sroberton](https://twitter.com/sroberton) - clj-kondo / linters
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
 ## October 22, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
+
 **Talks** (up to 4, 5-20min each):
 * Filippo - Maybe (conclusion to monad talk)
 * Carlo - either Specter or composable continuations
@@ -18,6 +14,8 @@ http://www.meetup.com/clj-syd
 
 ## November 26, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
-**Talks** (up to 4, 5-20min each):
-* maybe Alain - what's missing from Clojure that we should have from Common Lisp
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+
+**Theme: comparing Clojure to other languages -- what can we learn, what are we missing, what do we have that's an improvement**:
+* Alain - Common Lisp (especially: what's missing from Clojure that we could/should have from Common Lisp)
+* Richard / Sam - Haskell
+* name - language
