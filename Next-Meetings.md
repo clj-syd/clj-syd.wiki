@@ -16,6 +16,6 @@ http://www.meetup.com/clj-syd
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Theme: comparing Clojure to other languages -- what can we learn, what are we missing, what do we have that's an improvement**:
-* Alain - Common Lisp (especially: what's missing from Clojure that we could/should have from Common Lisp)
+* Alain - From Common Lisp to Clojure: Paradise Lost (or Paradise Regained?)
 * Richard / Sam - Haskell
 * name - language
