@@ -8,7 +8,7 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Filippo - Maybe (conclusion to monad talk)
-* Carlo - either Specter or composable continuations
+* Carlo - Composable continuations
 * maybe Steve - Specter, if Carlo is talking about continuations?
 * name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
 
