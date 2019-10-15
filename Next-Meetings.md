@@ -7,10 +7,9 @@ http://www.meetup.com/clj-syd
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
 **Talks** (up to 4, 5-20min each):
-* Filippo - Maybe (conclusion to monad talk)
 * Carlo - Composable continuations
-* maybe Steve - Specter, if Carlo is talking about continuations?
-* name - [@twitter_handle](https://twitter.com/twitter_handle) - Title - Duration
+* Steve - Specter
+
 
 ## November 26, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
