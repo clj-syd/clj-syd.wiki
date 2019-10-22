@@ -6,8 +6,8 @@ http://www.meetup.com/clj-syd
 
 **Talks** (up to 4, 5-20min each):
 * Carlo - Composable continuations
-* Steve - Specter
-* Burin - GraalVM + NativeImage
+* Steve - Specter - [code](https://github.com/stevebuik/clj-syd-specter)
+* Burin - GraalVM + NativeImage [code](https://github.com/agilecreativity/swiza-httpbin)
 
 ## November 26, 2019 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
