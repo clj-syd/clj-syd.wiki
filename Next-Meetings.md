@@ -6,5 +6,5 @@ http://www.meetup.com/clj-syd
 
 **Theme: comparing Clojure to other languages -- what can we learn, what are we missing, what do we have that's an improvement**:
 * Alain - From Common Lisp to Clojure: Paradise Lost (or Paradise Regained?)
-* Richard / Sam - Haskell
+* Sam - Haskell - Maybe Yes?
 * Clinton - Rust (if I get time to put something together over the weekend)
