@@ -12,6 +12,8 @@ http://www.meetup.com/clj-syd
 ## Tuesday March 24, 2020 ##
 **Where:** Rokt (Level 13, 300 Elizabeth Street, Surry Hills)
 
+* Andrew — Impressions of Clojure running a startup
+* &lt;potential volunteer???&gt; — &lt;spec 2 ???&gt;
 * &lt;your name goes here&gt; — &lt;your talk title goes here&gt;
 
 
